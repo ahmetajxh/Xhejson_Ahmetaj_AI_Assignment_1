@@ -1,2 +1,9 @@
-# Xhejson_Ahmetaj_AI_Assignment_1
-Assignment
+This repository contains my solution for Assignment 1 of the CEN352 Artificial Intelligence course. The goal of the assignment is to design an original search problem, implement two search strategies, and evaluate their performance based on completeness, optimality, and computational efficiency.
+
+The problem I created is called “City Courier Delivery.” It represents a courier navigating a small city to deliver packages to specific destinations. The city is modeled as a weighted graph where locations represent nodes, and roads represent connections with positive travel times. The courier begins at a starting location called DEPOT and must deliver packages to three different locations within the city. The objective is to find the optimal route that completes all deliveries with the lowest total travel cost.
+
+The assignment requires the use of two algorithms: Uniform Cost Search (UCS) and A* search. UCS is used as the uninformed search method, expanding states based purely on the accumulated travel cost. A* search is used as the informed search method. For A*, an admissible heuristic was designed to estimate the remaining cost by considering the farthest undelivered location based on precomputed shortest paths. This heuristic never overestimates the remaining travel cost, ensuring that A* returns optimal solutions.
+
+The results of the assignment show that both UCS and A* are complete and optimal for this problem because the state space is finite and all travel costs are positive. However, A* significantly outperforms UCS in terms of efficiency. While both algorithms find the same optimal delivery route, A* expands fewer nodes, uses a smaller frontier, and reaches the solution faster. This demonstrates the advantage of using informed search strategies when a suitable heuristic is available.
+
+This repository includes the full implementation of the problem, along with the written report summarizing the domain, algorithm behavior, heuristic properties, and evaluation results. The assignment highlights practical understanding of search algorithms and provides a clear comparison between uninformed and informed search methods within an original domain.
